@@ -2,6 +2,12 @@
 
 X의 타임라인을 지정한 날짜와 시간까지 자동으로 스크롤하는 Tampermonkey 유저스크립트.
 
+## 시연 영상
+
+![X Timeline Jump에서 오전 5시 03분을 선택하고 팔로잉 타임라인을 자동으로 스크롤해 목표 시각에 도착하는 모습](./demo/xtj-inline.gif)
+
+[배경음과 함께 전체 영상 보기 (MP4, 44초)](https://raw.githubusercontent.com/Kojun123/X-Timeline-Jump/main/demo/xtj-full.mp4)
+
 ## 설치방법
 
 1. Chrome에 Tampermonkey를 설치하고 활성화 합니다.
